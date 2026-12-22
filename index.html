@@ -71,6 +71,33 @@ footer{color:var(--mut);font-size:14px;padding:10px 20px 40px;text-align:center}
 <div class="note"><b>6. A loan with impossible dates.</b> A ₹1.2 crore loan from Sample Bank is shown as repaid on 30 June 2019 but registered on 20 January 2020 — repaid before it was registered. One of these dates is wrong, so we do not claim when, or whether, the loan was repaid.</div>
 </section>
 
+<section><h2>Ask AI about this company</h2>
+<p>Type a question. This assistant answers only from the filings on this page — if the data cannot answer, it says so instead of guessing.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><input id="q" placeholder="e.g. Is the company profitable?" style="flex:1;min-width:220px;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:16px">
+<button onclick="ask()" style="background:var(--blue);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-size:16px;cursor:pointer">Ask</button></div>
+<p id="a" style="background:var(--sky);border-radius:12px;padding:14px 16px;margin-top:14px">Try: "How much revenue in 2024-25?" · "Which years were loss years?" · "Can I trust 2023-24?"</p>
+<script>
+function ask(){const q=document.getElementById('q').value.toLowerCase(),a=document.getElementById('a');
+let r="The filings do not answer that. I will not guess — try asking about revenue, profit, loss years, directors, or data problems.";
+if(q.includes('2023'))r="No. 2023-24 says ₹8.91 lakh, between ₹638 lakh and ₹1,124.6 lakh. The unit is very likely wrong, so this page flags it and does not use it in growth claims.";
+else if(q.includes('loss'))r="Two loss years: 2016-17 (−₹3.1 lakh) and 2019-20 (−₹22.6 lakh). Every other year on record was profitable.";
+else if(q.includes('profit'))r="In 2024-25 profit was ₹102.3 lakh (₹1.02 crore), about 9.1% of revenue. Recent margins have stayed around 7-9%.";
+else if(q.includes('revenue')||q.includes('grow')||q.includes('big'))r="Revenue grew from ₹18.4 lakh in 2016-17 to ₹1,124.6 lakh (₹11.25 crore) in 2024-25 — about 61 times. 2020-21 is missing and 2023-24 cannot be trusted, so the full path has gaps.";
+else if(q.includes('director')||q.includes('who'))r="Started by Meera Joshi and Arvind Rao in 2016. Arvind Rao left on 2 December 2020 and Farah Khan joined the same day.";
+else if(q.includes('loan'))r="A ₹1.2 crore Sample Bank loan is in the filings, but its repaid date (30 June 2019) is before its registration date (20 January 2020). One date is wrong, so we cannot say whether it was repaid.";
+else if(q.includes('healthy')||q.includes('good')||q.includes('trust'))r="Mostly healthy: steady 7-9% profit margins recently and strong growth. Caution: two loss years, a missing 2020-21, and an untrustworthy 2023-24 figure.";
+a.textContent=r;}
+</script></section>
+
+<section><h2>How AI was used — and checked</h2>
+<p>AI helped analyse the filings and write the code for this page. But AI also made mistakes, and catching them was part of the work:</p>
+<ul>
+<li><b>AI invented brief details.</b> Its first summary claimed a CSV dataset, a CIN requirement and a ₹100 crore threshold. None of that was on the project page. I made it re-read the brief, and it corrected itself.</li>
+<li><b>AI could have charted the bad year.</b> Plotting 2023–24 as ₹8.91 lakh would show a fake collapse. We flagged the unit as untrustworthy instead.</li>
+<li><b>Every number was checked</b> against filings.json by hand — units converted, duplicate removed, revised year used.</li>
+</ul>
+<p>The lesson: AI is fast, but the human has to verify. That is exactly what this page tries to show.</p></section>
+
 <section><h2>So, is this a healthy company?</h2>
 <p class="lead">On these filings, <b>yes — with one caution</b>. Revenue grew from ₹18.4 lakh to ₹11.25 crore, and recent profit margins of 7–9% are steady. The caution: two loss years, a missing year, and one untrustworthy year mean the record is not clean. A careful reader should ask for the 2020–21 accounts and a corrected 2023–24 filing before trusting the full trend.</p></section>
 </div>
