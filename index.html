@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tarangini Packaging — A Company's Story</title>
+<style>
+:root{--navy:#0b2a4a;--blue:#1463b7;--sky:#e8f2fb;--green:#12805c;--red:#c0392b;--amber:#b7791f;--ink:#17212b;--mut:#5b6b7a;--line:#d9e4ee}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#f6f9fc;line-height:1.55}
+header{background:var(--navy);color:#fff;padding:34px 20px 28px}.wrap{max-width:920px;margin:auto;padding:0 20px}
+.kicker{letter-spacing:.14em;text-transform:uppercase;font-size:12px;opacity:.8}h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:8px 0}
+.sub{font-size:18px;opacity:.92;max-width:720px}.badge{display:inline-block;background:#fff2;color:#fff;border:1px solid #fff5;border-radius:999px;padding:4px 12px;font-size:13px;margin-top:10px}
+section{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin:20px auto}
+h2{color:var(--navy);margin:0 0 10px;font-size:24px}.lead{font-size:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--sky);border-radius:14px;padding:16px}.big{font-size:30px;font-weight:800;color:var(--navy)}.lab{color:var(--mut);font-size:14px}
+.good{color:var(--green);font-weight:700}.bad{color:var(--red);font-weight:700}.warn{color:var(--amber);font-weight:700}
+.bar-row{display:grid;grid-template-columns:86px 1fr 92px;gap:10px;align-items:center;margin:10px 0;font-size:14px}
+.bar{height:22px;background:#edf2f7;border-radius:6px;overflow:hidden}.fill{height:100%;background:var(--blue);border-radius:6px}
+.fill.loss{background:var(--red)}.fill.unclear{background:repeating-linear-gradient(45deg,#d9a441,#d9a441 6px,#f3d9a4 6px,#f3d9a4 12px)}
+.timeline{border-left:3px solid var(--line);margin-left:8px;padding-left:22px}.ev{position:relative;margin:18px 0}.ev:before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--blue)}
+.date{color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}
+.note{background:#fff8e6;border:1px solid #f0d48a;border-radius:12px;padding:14px 16px;margin:12px 0}
+footer{color:var(--mut);font-size:14px;padding:10px 20px 40px;text-align:center}
+@media(max-width:560px){.bar-row{grid-template-columns:70px 1fr 78px}section{padding:18px}table{font-size:13px}}
+</style></head><body>
+<header><div class="wrap"><div class="kicker">A company's story · from its filings</div>
+<h1>Tarangini Packaging Private Limited</h1>
+<p class="sub">A small packaging company that started in 2016, lost money twice, and grew to over ₹11 crore in revenue by 2024–25. One year's figure cannot be trusted — this page says so, instead of hiding it.</p>
+<span class="badge">Sample company — every figure is made up, as stated in the dataset</span></div></header>
+
+<div class="wrap">
+<section><h2>The story in one minute</h2>
+<p class="lead">Tarangini began in <b>July 2016</b> with ₹1 lakh capital and two directors, Meera Joshi and Arvind Rao. Its first year was tiny and loss-making. Then revenue grew fast, dipped into a loss again in 2019–20, and after that climbed steadily. By <b>2024–25</b> it earned <b>₹11.25 crore</b> and kept <b>₹1.02 crore</b> as profit — about <b>9 paise of profit on every rupee</b> of sales.</p>
+<div class="cards">
+<div class="card"><div class="big">₹11.25 Cr</div><div class="lab">Revenue, 2024–25 — its biggest year on record</div></div>
+<div class="card"><div class="big">₹1.02 Cr</div><div class="lab">Profit, 2024–25 — about 9.1% of revenue</div></div>
+<div class="card"><div class="big">61×</div><div class="lab">Revenue growth since 2016–17 (₹18.4 lakh → ₹1,124.6 lakh)</div></div>
+<div class="card"><div class="big">2 loss years</div><div class="lab">2016–17 and 2019–20 — growth was not smooth</div></div>
+</div></section>
+
+<section><h2>How revenue grew</h2>
+<p>All figures converted to ₹ lakh so years can be compared. The striped bar is the year we cannot trust — see below.</p>
+<div id="chart"></div>
+<p class="lab">2020–21 accounts are missing from the filings, so there is no bar for that year. We did not guess it.</p></section>
+
+<section><h2>Year by year</h2>
+<table><tr><th>Year</th><th>Revenue</th><th>Profit</th><th>Profit per ₹100 sales</th></tr>
+<tr><td>2016–17</td><td>₹18.4 L</td><td class="bad">−₹3.1 L</td><td>−₹16.8</td></tr>
+<tr><td>2017–18</td><td>₹96.4 L</td><td class="good">₹4.1 L</td><td>₹4.3</td></tr>
+<tr><td>2018–19</td><td>₹214.7 L</td><td class="good">₹18.2 L</td><td>₹8.5</td></tr>
+<tr><td>2019–20</td><td>₹198.3 L</td><td class="bad">−₹22.6 L</td><td>−₹11.4</td></tr>
+<tr><td>2020–21</td><td colspan="3" class="warn">No accounts in the filings — unknown</td></tr>
+<tr><td>2021–22 (revised)</td><td>₹412.9 L</td><td class="good">₹29.8 L</td><td>₹7.2</td></tr>
+<tr><td>2022–23</td><td>₹638 L</td><td class="good">₹54 L</td><td>₹8.5</td></tr>
+<tr><td>2023–24</td><td class="warn">₹8.91 — unit unclear</td><td class="warn">₹0.77 — unit unclear</td><td>₹8.6</td></tr>
+<tr><td>2024–25</td><td>₹1,124.6 L</td><td class="good">₹102.3 L</td><td>₹9.1</td></tr></table>
+<p><b>What this means:</b> the company first learned to make money (2017–19), then had a bad year where it lost ₹11.4 on every ₹100 of sales (2019–20). Since the revised 2021–22 accounts, profit has stayed healthy at roughly ₹7–9 per ₹100 of sales while revenue kept growing. That is a stronger sign than growth alone.</p></section>
+
+<section><h2>What else happened</h2><div class="timeline">
+<div class="ev"><div class="date">11 July 2016</div><b>Company started.</b> Directors Meera Joshi and Arvind Rao, capital ₹1 lakh.</div>
+<div class="ev"><div class="date">15 February 2019</div><b>Money raised.</b> 15,000 shares allotted, raising ₹45 lakh — growth needed funding.</div>
+<div class="ev"><div class="date">2 December 2020</div><b>Board change.</b> Arvind Rao left; Farah Khan joined the same day.</div>
+<div class="ev"><div class="date">2022–23</div><b>Ownership widened.</b> Shareholders grew from 2 (in 2016–18 returns) to 5.</div>
+<div class="ev"><div class="date">2024–25</div><b>Biggest year yet.</b> ₹11.25 crore revenue, ₹1.02 crore profit.</div>
+</div></section>
+
+<section><h2>Problems hidden in the data — and how we handled them</h2>
+<div class="note"><b>1. Units keep changing.</b> 2016–17 is in rupees, most years in lakhs, 2022–23 in crores. We converted everything to ₹ lakh before comparing. Without this, growth looks wildly wrong.</div>
+<div class="note"><b>2. 2023–24 cannot be trusted.</b> It says revenue ₹8.91 <i>lakhs</i>, between ₹638 lakh (2022–23) and ₹1,124.6 lakh (2024–25). That would mean revenue collapsed by 99% and then grew 126×, while profit margin stayed a normal 8.6%. The unit is very likely wrong in the filing, but we cannot prove it — so we show the figure with a warning and do not use it in any growth claim.</div>
+<div class="note"><b>3. A duplicate year.</b> 2018–19 accounts appear twice with the same figures (one date written 29/10/2019, one 2019-10-29). We counted the year once.</div>
+<div class="note"><b>4. A revised year.</b> 2021–22 was first filed as ₹402.9 L revenue / ₹31.5 L profit, then revised to ₹412.9 L / ₹29.8 L. We use the revised figures and label them.</div>
+<div class="note"><b>5. A missing year.</b> There are no 2020–21 accounts. The chart has a gap; we did not fill it with a guess.</div>
+<div class="note"><b>6. A loan with impossible dates.</b> A ₹1.2 crore loan from Sample Bank is shown as repaid on 30 June 2019 but registered on 20 January 2020 — repaid before it was registered. One of these dates is wrong, so we do not claim when, or whether, the loan was repaid.</div>
+</section>
+
+<section><h2>So, is this a healthy company?</h2>
+<p class="lead">On these filings, <b>yes — with one caution</b>. Revenue grew from ₹18.4 lakh to ₹11.25 crore, and recent profit margins of 7–9% are steady. The caution: two loss years, a missing year, and one untrustworthy year mean the record is not clean. A careful reader should ask for the 2020–21 accounts and a corrected 2023–24 filing before trusting the full trend.</p></section>
+</div>
+<footer>Built from the provided filings.json · Sample data — company and figures are made up · Figures converted to ₹ lakh for comparison</footer>
+<script>
+const data=[["2016–17",18.4],["2017–18",96.4],["2018–19",214.7],["2019–20",198.3],["2021–22*",412.9],["2022–23",638],["2023–24 ?",8.91,"unclear"],["2024–25",1124.6]];
+const max=1124.6,el=document.getElementById('chart');
+data.forEach(([y,v,c])=>{const w=c?18:Math.max(2,v/max*100);
+el.innerHTML+=`<div class="bar-row"><span>${y}</span><div class="bar"><div class="fill ${c||''}" style="width:${w}%"></div></div><span>${c?'unit unclear':'₹'+v+' L'}</span></div>`});
+</script></body></html>
